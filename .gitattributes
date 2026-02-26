@@ -1,0 +1,16 @@
+# Unity YAML text files
+*.unity text eol=lf
+*.prefab text eol=lf
+*.asset text eol=lf
+*.meta text eol=lf
+
+# Recommended: treat YAML as text for better diffs
+*.unity merge=unityyamlmerge eol=lf
+*.prefab merge=unityyamlmerge eol=lf
+*.asset merge=unityyamlmerge eol=lf
+
+# Large/binary examples (you can add LFS later)
+*.png binary
+*.fbx binary
+*.wav binary
+*.mp4 binary
